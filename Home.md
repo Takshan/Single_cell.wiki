@@ -21,7 +21,7 @@ Biomarkers for early detection of SD based on molecular features of the patients
 **~ Early detection save lives.**
 
 DEG analysis extracted from blood or peripheral blood mononuclear cells (PBMCs).
-![](./images/biomarker.png "Dengue Virus")
+![](https://github.com/Takshan/Single_cell/blob/main/images/biomarker.png "Dengue Virus")
 
 
 The data consists of **4** individuals with **Dengue Positive** and **4 Dengue Negative** or Control and therefore has 8 datsets in total.<br>
@@ -29,4 +29,4 @@ The data consists of **4** individuals with **Dengue Positive** and **4 Dengue N
 The datasets was Standardize  for each same and merged for  the analysis by using scanpy package.<br>
 
 Anotation of the genes and custering this highly dimensions data is required to identify groups of cells based on the similarities of the transcripts without any prior knowledge of the labels. Moreover, in most situations we do not even know the number of clusters a priori. The problem is made even more challenging due to the high level of noise (both technical and biological).
-![](./figures/umap_leiden.png)
+![](https://github.com/Takshan/Single_cell/blob/main/figures/umap_leiden.png)
