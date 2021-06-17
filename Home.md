@@ -8,7 +8,7 @@ Each year, up to 400 million people get infected with dengue. Approximately 100 
 Dengue is caused by one of any of four related viruses: Dengue virus 1, 2, 3, and 4.  For this reason, a person can be infected with a dengue virus as many as four times in his or her lifetime.
  [source](https://www.cdc.gov/dengue/index.html)
 
-![](./images/denv.png "Dengue Virus")
+https://github.com/Takshan/Single_cell/blob/main/images/denv.png
 
 Dengue virus infection presents a wide spectrum of manifestations including asymptomatic condition, dengue fever (DF), or severe forms, such as dengue hemorrhagic fever (DHF) and dengue shock syndrome (DSS) in affected individual
 Biomarkers provide a dynamic and powerful approach to understanding the spectrum of disease with applications in observational and analytic epidemiology, randomized clinical trials, screening and diagnosis and prognosis.<br>
